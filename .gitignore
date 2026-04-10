@@ -1,0 +1,8 @@
+node_modules/
+uploads/*
+!uploads/.gitkeep
+analytics.json
+.env
+*.log
+.DS_Store
+Thumbs.db
